@@ -13,6 +13,7 @@ return {
       html = { "prettierd", "prettier", stop_after_first = true },
       markdown = { "prettierd", "prettier", stop_after_first = true },
       yaml = { "prettierd", "prettier", stop_after_first = true },
+      python = { "ruff_fix", "ruff_format" },
       ["*"] = { "trim_whitespace" },
     },
   },
